@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Max Number</title>
+</head>
+<body>
+    <script>
+        let X, A, B, C;
+
+        X = Number(prompt("Enter X:"));
+        A = Number(prompt("Enter A:"));
+        B = Number(prompt("Enter B:"));
+        C = Number(prompt("Enter C:"));
+
+        let maxValue = -1;
+        let result = -1;
+
+        if(A < X && A > maxValue) {
+            maxValue = A;
+            result = "A";
+        }
+        if(B < X && B > maxValue) {
+            maxValue = B;
+            result = "B";
+        }
+        if(C < X && C > maxValue) {
+            maxValue = C;
+            result = "C";
+        }
+        
+        console.log(result);
+        
+    </script>
+</body>
+</html>
